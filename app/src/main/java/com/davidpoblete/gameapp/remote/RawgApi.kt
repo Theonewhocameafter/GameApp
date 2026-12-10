@@ -3,7 +3,7 @@ package com.davidpoblete.gameapp.remote
 import retrofit2.http.GET
 import retrofit2.http.Query
 
-interface TmbdApi {
+interface RawgApi {
 
     @GET("/games")
     suspend fun games(

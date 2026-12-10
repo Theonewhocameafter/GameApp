@@ -7,6 +7,6 @@ data class Game (
     val name: String,
     val released: String,
     val backgroundImage: String?,
-    val rating: Long,
+    val rating: String?,
 
-)
+    )
