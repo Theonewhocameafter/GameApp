@@ -29,7 +29,7 @@ object RetrofitClient {
         )
         .build()
 
-    val service : TmbdApi = retroFit.create()
+    val service : RawgApi = retroFit.create()
 
     private fun modifyRequest(chain : Interceptor.Chain): Response{
 
