@@ -22,7 +22,7 @@ object RetrofitClient {
     }
 
     private val retroFit = Retrofit.Builder()
-        .baseUrl("https://api.rawg.io/api")
+        .baseUrl("https://api.rawg.io/api/")
         .client(okHttpClient)
         .addConverterFactory(
             json.asConverterFactory("application/json".toMediaType())
