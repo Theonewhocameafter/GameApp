@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">GameApp</string>
+    <string name="movies_auth_error">Ejemplo mensaje excepción 1</string>
+    <string name="movies_server_error">Ejemplo mensaje excepción 2\n</string>
+    <string name="movies_connection_error">Ejemplo 3\n</string>
+    <string name="movies_response_error">Ejemplo 4</string>
+    <string name="retry">Reintentar</string>
 </resources>

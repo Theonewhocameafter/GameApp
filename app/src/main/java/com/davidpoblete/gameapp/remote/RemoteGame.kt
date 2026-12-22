@@ -11,5 +11,5 @@ data class RemoteGame (
     val slug : String,
     @SerialName("background_image")
     val backgroundImage: String? = null,
-    val rating : String?
+    val rating : Double?
 )
