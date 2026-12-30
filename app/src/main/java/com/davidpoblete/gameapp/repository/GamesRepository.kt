@@ -21,4 +21,20 @@ internal class GamesRepository (
             )
         }
     }
+
+    suspend fun fetchGameDetail(gameId: Int) : Game{
+
+        val detail = api.gameDetail(
+            gameId = gameId
+        )
+
+        return Game(
+            id = detail.id,
+            slug = detail.slug,
+            name = detail.name,
+            released = detail.released,
+            backgroundImage = detail.backgroundImage,
+            rating = detail.rating
+        )
+    }
 }

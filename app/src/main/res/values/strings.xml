@@ -5,4 +5,5 @@
     <string name="movies_connection_error">Ejemplo 3\n</string>
     <string name="movies_response_error">Ejemplo 4</string>
     <string name="retry">Reintentar</string>
+    <string name="error_loading_game">Error loading game</string>
 </resources>
