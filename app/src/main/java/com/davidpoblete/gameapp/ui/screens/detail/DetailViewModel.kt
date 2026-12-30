@@ -10,7 +10,7 @@ import com.davidpoblete.gameapp.repository.GamesRepository
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
 
-internal class DetailViewModel(val gameId: Int) : ViewModel() {
+internal class DetailViewModel(val gameId: Long) : ViewModel() {
 
     var state by mutableStateOf(DetailState(isLoading = true))
         private set

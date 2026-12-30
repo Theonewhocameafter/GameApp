@@ -22,7 +22,7 @@ internal class GamesRepository (
         }
     }
 
-    suspend fun fetchGameDetail(gameId: Int) : Game{
+    suspend fun fetchGameDetail(gameId: Long) : Game{
 
         val detail = api.gameDetail(
             gameId = gameId

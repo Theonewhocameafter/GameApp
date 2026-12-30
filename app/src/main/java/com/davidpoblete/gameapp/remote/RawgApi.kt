@@ -14,8 +14,8 @@ interface RawgApi {
 
     @GET("games/{id}")
     suspend fun gameDetail(
-        @Path("id") gameId: Int
-    ): Game
+        @Path("id") gameId: Long
+    ): RemoteGame
 
 
 }

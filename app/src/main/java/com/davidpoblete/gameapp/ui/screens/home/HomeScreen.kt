@@ -32,16 +32,19 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.davidpoblete.gameapp.R
+import com.davidpoblete.gameapp.model.Game
 import com.davidpoblete.gameapp.ui.component.GameItem
 
 @RequiresExtension(extension = Build.VERSION_CODES.S, version = 7)
 @Composable
 fun HomeScreen(
-    viewModel: HomeViewModel = viewModel()
+    viewModel: HomeViewModel = viewModel(),
+    onGameClick: (Game) -> Unit
 ) {
     HomeContent(
         state = viewModel.state,
-        onRetry = viewModel::retry
+        onRetry = viewModel::retry,
+        onGameClick = onGameClick
     )
 }
 
@@ -49,7 +52,8 @@ fun HomeScreen(
 @Composable
 internal fun HomeContent(
     state: HomeUiState,
-    onRetry: () -> Unit
+    onRetry: () -> Unit,
+    onGameClick: (Game) -> Unit
 ) {
 
     Scaffold(
@@ -107,7 +111,9 @@ internal fun HomeContent(
                     items(state.ready) { game ->
                         GameItem(
                             game = game
-                        ) { }
+                        ) {
+                            onGameClick(game)
+                        }
 
                     }
                 }
@@ -128,6 +134,7 @@ fun HomeScreenPreview() {
             ready = emptyList(),
             isLoading = false
         ),
-        onRetry = {}
+        onRetry = {},
+        onGameClick = {}
     )
 }
